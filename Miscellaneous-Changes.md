@@ -1,0 +1,22 @@
+Under Construction
+
+- Extra slabs and stairs
+- Charcoal blocks
+- Berry pie
+- Netherite anvil
+- Armor + wings = armor wings
+- Copper buttons
+- Repairing anvil using smithing table
+- Craftable sculk catalyst
+- Craftable trident
+- Sticks from saplings
+- Rooted dirt -> roots
+- Roots + dirt -> rooted dirt
+- Mossy cobblestone -> moss carpet
+- Moss carpet -> moss
+- Deepslate -> polished deepslate
+- Feather bed
+- Cobweb from honey/slime
+- Craftable horse armor
+- Illuminated torchflower
+- Craft obsidian in inventory
